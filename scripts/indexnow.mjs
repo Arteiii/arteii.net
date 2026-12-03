@@ -23,27 +23,25 @@ const key = keyFile.slice(0, -4);
 const sitemap = readFileSync(join(BUILD, "sitemap.xml"), "utf8");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 
-// only the visible page text counts, so asset hashes in the HTML do not
-// mark every page as changed after a CSS or JS change
-function pageText(url) {
+// only the <main> part of a page counts, and content hashes in asset file
+// names are removed, so a CSS or JS change does not mark every page as
+// changed. The HTML is only hashed, never output.
+function pageContent(url) {
   const path = new URL(url).pathname.replace(/^\//, "");
   const file = join(BUILD, path, path === "" || path.endsWith("/") ? "index.html" : "");
   if (!existsSync(file)) return null;
   const html = readFileSync(file, "utf8");
-  const main = html.match(/<main[\s\S]*<\/main>/)?.[0] ?? html;
-  return main
-    .replace(/<script[\s\S]*?<\/script>/g, "")
-    .replace(/<style[\s\S]*?<\/style>/g, "")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+  const start = html.indexOf("<main");
+  const end = html.lastIndexOf("</main>");
+  const main = start !== -1 && end > start ? html.slice(start, end) : html;
+  return main.replace(/\.[0-9a-f]{8,}\.(js|css)/g, ".$1");
 }
 
 const old = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, "utf8")) : {};
 const now = {};
 const changed = [];
 for (const url of urls) {
-  const text = pageText(url);
+  const text = pageContent(url);
   if (text === null) continue;
   now[url] = createHash("sha256").update(text).digest("hex");
   if (old[url] !== now[url]) changed.push(url);
