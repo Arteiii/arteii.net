@@ -1,8 +1,9 @@
 ---
 id: broadcast
-title: Broadcast
 sidebar_position: 1
-description: broadcast
+title: "Tokio broadcast Channel"
+sidebar_label: "Broadcast"
+description: "The Tokio broadcast channel: send each message to many receivers, handle lagging receivers, with examples."
 ---
 
 # Broadcast Data Type in Tokio

@@ -1,8 +1,9 @@
 ---
 id: string
-title: String
 sidebar_position: 1
-description: std::str, std::string::String
+title: "Rust Strings: String vs &str"
+sidebar_label: "String"
+description: "Strings in Rust: String versus &str, UTF-8 encoding, ownership, slicing and common string operations."
 ---
 
 # String

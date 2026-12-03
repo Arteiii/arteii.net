@@ -1,5 +1,8 @@
 ---
 sidebar_position: 12
+title: "Python Functions: def, return and Arguments"
+sidebar_label: "Functions"
+description: "Python functions explained: def, return values, default and keyword arguments, and *args and **kwargs."
 ---
 
 # Functions

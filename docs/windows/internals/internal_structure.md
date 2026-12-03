@@ -1,5 +1,8 @@
 ---
 sidebar_position: 9
+title: "Windows Architecture Overview"
+sidebar_label: "Windows Architecture"
+description: "Windows architecture overview as a diagram: user mode, kernel mode, executive, kernel, drivers and HAL."
 ---
 
 # Windows Architecture

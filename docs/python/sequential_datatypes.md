@@ -1,5 +1,8 @@
 ---
 sidebar_position: 3
+title: "Python Sequential Data Types"
+sidebar_label: "Sequential Datatypes"
+description: "Sequential data types in Python: lists, tuples and strings, indexing, slicing and common sequence operations."
 ---
 
 # Sequential Datatypes

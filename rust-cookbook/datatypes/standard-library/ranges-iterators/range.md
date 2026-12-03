@@ -1,7 +1,9 @@
 ---
 id: range
-title: Range
 sidebar_position: 1
+title: "Rust Range (std::ops::Range)"
+sidebar_label: "Range"
+description: "std::ops::Range in Rust: half-open intervals, inclusive ranges, iterating and checking if a value is contained."
 ---
 
 # Range

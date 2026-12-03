@@ -1,7 +1,9 @@
 ---
 id: conventions
-title: Conventions
 sidebar_position: 1
+title: "Windows Programming Conventions"
+sidebar_label: "Conventions"
+description: "Windows programming conventions: Unicode (UTF-16LE) strings, A and W function variants, and Hungarian notation."
 ---
 
 # Conventions

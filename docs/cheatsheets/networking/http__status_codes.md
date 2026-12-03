@@ -2,6 +2,8 @@
 sidebar_position: 3
 sidebar_label: Web
 id: web
+title: "HTTP Status Codes Cheat Sheet"
+description: "HTTP status codes cheat sheet: 1xx informational, 2xx success, 3xx redirects, 4xx client errors and 5xx server errors explained."
 ---
 
 # Web

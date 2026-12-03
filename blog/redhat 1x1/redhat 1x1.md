@@ -1,10 +1,11 @@
 ---
 slug: redhat1x1
-title: Red Hat 1x1
 authors: [arteii]
 keywords: [linux101, Linux, Linux 1x1. Linux Cheat Sheet, Red Hat]
 date: 2023-07-15T18:00
 draft: true
+title: "Red Hat 1x1: Linux Basics and File System"
+description: "Linux basics for Red Hat systems: the file system hierarchy, everything-is-a-file, and essential commands for administration."
 ---
 
 everything is a file and what is not should be one

@@ -1,6 +1,8 @@
 ---
 sidebar_position: 2
 sidebar_label: Open Source Licenses
+title: "Open Source Licenses Compared"
+description: "Open source licenses compared: permissive (MIT, Apache, BSD) versus copyleft (GPL, MPL, EPL) and what each allows."
 ---
 
 # Open Source Licenses

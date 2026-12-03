@@ -1,8 +1,9 @@
 ---
 id: integers
-title: Integers
 sidebar_position: 1
-description: i8, i16, i32, i64, i128, isize, u8, u16, u32, u64, u128, usize
+title: "Rust Integer Types"
+sidebar_label: "Integers"
+description: "Rust integer types i8 to i128, u8 to u128, isize and usize: ranges, overflow behavior and literals."
 ---
 
 In Rust, integers are primitive types used to represent whole numbers.

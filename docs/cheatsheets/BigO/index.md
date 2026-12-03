@@ -1,6 +1,8 @@
 ---
 sidebar_position: 6
 sidebar_label: Big O
+title: "Big O Notation Cheat Sheet"
+description: "Big O notation cheat sheet: what time and space complexity mean and how common algorithm complexity classes compare."
 ---
 
 # Big O

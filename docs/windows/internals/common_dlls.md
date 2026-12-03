@@ -1,5 +1,8 @@
 ---
 sidebar_position: 1
+title: "Common Windows DLLs Explained"
+sidebar_label: "Common Dll's"
+description: "What the common Windows DLLs do: Kernel32, Advapi32, User32, Gdi32, Ntdll and more."
 ---
 
 # Common Dll's

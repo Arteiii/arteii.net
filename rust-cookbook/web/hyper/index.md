@@ -1,7 +1,9 @@
 ---
 id: hyper
-title: hyper
 sidebar_position: 3
+title: "hyper: HTTP Library for Rust"
+sidebar_label: "hyper"
+description: "hyper, the low-level HTTP library under Axum and Tower: fast HTTP/1 and HTTP/2 clients and servers in Rust."
 ---
 
 # hyper

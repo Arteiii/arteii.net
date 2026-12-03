@@ -1,7 +1,9 @@
 ---
 id: handles
-title: Handles
 sidebar_position: 2
+title: "Windows Handles Explained"
+sidebar_label: "Handles"
+description: "What Windows handles are: references to kernel objects like files, processes and threads, and how to close them."
 ---
 
 # Handles

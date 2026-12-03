@@ -1,5 +1,8 @@
 ---
 sidebar_position: 5
+title: "Python Sets and Frozensets"
+sidebar_label: "Sets"
+description: "Python sets: unique unordered elements, set operations like union and intersection, and immutable frozensets."
 ---
 
 # Sets

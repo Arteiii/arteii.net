@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
+description: "Global and local variables in Python: scope in functions, the global and nonlocal keywords and why globals are bad style."
 ---
-
 
 # Global And Local Variables
 

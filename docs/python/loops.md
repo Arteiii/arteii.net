@@ -1,7 +1,9 @@
 ---
 sidebar_position: 8
+title: "Python Loops: while, for, break and continue"
+sidebar_label: "Loops"
+description: "Loops in Python: while and for loops, range, break and continue, and the else clause on loops."
 ---
-
 
 # Loops
 

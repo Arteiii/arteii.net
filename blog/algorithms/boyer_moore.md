@@ -2,6 +2,7 @@
 slug: boyer-moore
 authors: arteii
 date: 2024-10-07T12:38
+description: "How the Boyer-Moore string search algorithm works: bad character and good suffix rules, with a step-by-step example and implementation."
 ---
 
 # The Boyer-Moore Algorithm

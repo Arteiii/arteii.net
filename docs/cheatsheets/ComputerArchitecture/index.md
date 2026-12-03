@@ -1,6 +1,8 @@
 ---
 sidebar_position: 4
 sidebar_label: Computer Architecture
+title: "Computer Architecture Cheat Sheet"
+description: "Computer architecture basics: how CPUs, memory and I/O are structured and organized at the hardware level."
 ---
 
 # Computer Architecture

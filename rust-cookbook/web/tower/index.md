@@ -1,7 +1,9 @@
 ---
 id: tower
-title: tower
 sidebar_position: 2
+title: "tower: Middleware for Rust Services"
+sidebar_label: "tower"
+description: "tower in Rust: the Service trait and reusable middleware like timeouts, retries and rate limiting for axum apps."
 ---
 
 # Tower

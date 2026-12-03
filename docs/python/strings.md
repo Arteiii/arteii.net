@@ -1,5 +1,8 @@
 ---
 sidebar_position: 17
+title: "Python Strings: split, join and Methods"
+sidebar_label: "Strings"
+description: "Working with strings in Python: split, rsplit, splitlines, partition, join, find, replace and other string methods."
 ---
 
 # Strings

@@ -1,5 +1,8 @@
 ---
 sidebar_position: 18
+title: "Python Exceptions: try, except, finally"
+sidebar_label: "Exceptions"
+description: "Handling errors in Python with try, except, else and finally, and raising your own exceptions."
 ---
 
 # Exceptions
