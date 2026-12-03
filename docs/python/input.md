@@ -1,5 +1,8 @@
 ---
 sidebar_position: 6
+title: "Python input(): Reading User Input"
+sidebar_label: "Input"
+description: "Reading user input in Python with input(): prompts, converting the returned string to numbers and validating input."
 ---
 
 # Input

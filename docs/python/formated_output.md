@@ -1,5 +1,8 @@
 ---
 sidebar_position: 10
+title: "Python Formatted Output: print and f-strings"
+sidebar_label: "Formated Output"
+description: "Formatted output in Python: print arguments, sep and end, string formatting and f-strings."
 ---
 
 # Formated Output

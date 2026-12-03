@@ -1,5 +1,8 @@
 ---
 sidebar_position: 9
+title: "Python: Read and Write Files"
+sidebar_label: "Read & Write Files"
+description: "Reading and writing files in Python: open() modes, reading lines, writing text and using with for safe file handling."
 ---
 
 # Read & Write Files

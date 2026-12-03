@@ -3,6 +3,8 @@ sidebar_position: 2
 sidebar_label: Ports
 toc_min_heading_level: 2
 toc_max_heading_level: 5
+title: "Network Ports and Port Ranges"
+description: "Network port ranges (well-known, registered, dynamic) and a reference of common TCP and UDP ports."
 ---
 
 # Ports

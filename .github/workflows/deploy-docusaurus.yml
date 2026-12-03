@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -84,9 +88,40 @@ jobs:
           yarn install --frozen-lockfile
           yarn build
 
-      - name: Deploy to GitHub Pages
+      # Cloudflare Pages publishes the gh-pages branch (no build on Cloudflare)
+      - name: Mark build
+        run: echo "${{ github.sha }}" > build/build-id.txt
+
+      - name: Push to gh-pages
         if: success()
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./build
+
+      - name: Wait until Cloudflare Pages serves this build
+        run: |
+          for i in $(seq 1 40); do
+            if [ "$(curl -fsS "https://arteii.net/build-id.txt?t=$i" 2>/dev/null)" = "${{ github.sha }}" ]; then
+              echo "live"; exit 0
+            fi
+            sleep 15
+          done
+          echo "not live after 10 minutes"; exit 1
+
+      # IndexNow: only pages whose text changed since the last deploy
+      - name: Restore IndexNow state
+        uses: actions/cache/restore@v6
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.sha }}
+          restore-keys: indexnow-
+
+      - name: Notify IndexNow
+        run: node scripts/indexnow.mjs
+
+      - name: Save IndexNow state
+        uses: actions/cache/save@v6
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.sha }}

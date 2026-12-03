@@ -1,0 +1,37 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+
+# Docusaurus bundles have a content hash in the file name
+/assets/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/css/styles.*
+  Cache-Control: public, max-age=31536000, immutable
+
+# fonts and images rarely change
+/assets/fonts/*
+  Cache-Control: public, max-age=2592000
+/img/*
+  Cache-Control: public, max-age=604800
+/icons/*
+  Cache-Control: public, max-age=604800
+
+# CV downloads should always be fresh
+/download/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+/download/*.vcf
+  Content-Type: text/vcard; charset=utf-8
+
+/build-id.txt
+  Cache-Control: no-store

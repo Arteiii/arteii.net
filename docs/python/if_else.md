@@ -1,5 +1,8 @@
 ---
 sidebar_position: 7
+title: "Python if, elif and else"
+sidebar_label: "if else"
+description: "Conditional statements in Python: if, elif and else, plus comparison and logical operators."
 ---
 
 # if else

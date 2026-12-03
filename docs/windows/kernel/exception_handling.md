@@ -1,17 +1,14 @@
 ---
 sidebar_position: 4
-
 keyword:
   - Kernel Mode Driver Development
   - Windows Driver Kit (WDK)
   - C++ Driver Programming
   - Windows Kernel Programming
-
 image: ./img/first_driver_preview.jpg
-
-description: Start pasting your first kernel driver now!
-
 sidebar_label: Exception Handling
+title: "Kernel Driver Exception Handling and RAII"
+description: "Exception handling in Windows kernel drivers: RAII in C++, structured exception handling (SEH) and cleanup patterns."
 ---
 
 # Exception Handling

@@ -1,6 +1,8 @@
 ---
 sidebar_position: 1
 sidebar_label: Linker
+title: "MSVC Linker and Debug Settings"
+description: "Visual Studio linker settings: generating debug info and keeping the PDB path out of the executable."
 ---
 
 # Linker

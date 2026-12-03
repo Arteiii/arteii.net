@@ -1,7 +1,9 @@
 ---
 sidebar_position: 13
+title: "Python Recursive Functions"
+sidebar_label: "Recursive Functions"
+description: "Recursion in Python: how a function calls itself, base cases, and examples like factorial and Fibonacci."
 ---
-
 
 # Recursive Functions
 

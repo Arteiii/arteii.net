@@ -1,8 +1,9 @@
 ---
 id: character
-title: Character
 sidebar_position: 4
-description: char
+title: "Rust char Type"
+sidebar_label: "Character"
+description: "The char type in Rust: a 4-byte Unicode scalar value, how it differs from bytes, and working with characters."
 ---
 
 In Rust, the `char` type represents a single Unicode scalar value, which means it can store more than just ASCII

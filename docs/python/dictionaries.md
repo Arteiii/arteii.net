@@ -1,5 +1,8 @@
 ---
 sidebar_position: 4
+title: "Python Dictionaries"
+sidebar_label: "Dictionaries"
+description: "Python dictionaries explained: creating dicts, key-value pairs, KeyError handling, and common dict methods."
 ---
 
 # Dictionaries

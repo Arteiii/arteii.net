@@ -1,7 +1,9 @@
 ---
 id: logging
-title: Logging
 sidebar_position: 3
+title: "Rust Logging with log and env_logger"
+sidebar_label: "Logging"
+description: "Logging in Rust: log levels, the log crate facade and backends like env_logger for configurable output."
 ---
 
 # Logging

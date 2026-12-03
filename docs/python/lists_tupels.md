@@ -1,7 +1,9 @@
 ---
 sidebar_position: 14
+title: "Python Lists and Tuples"
+sidebar_label: "Lists & Tupels"
+description: "Python lists and tuples: list methods, using a list as stack or queue, slicing and the difference to tuples."
 ---
-
 
 # Lists & Tupels
 

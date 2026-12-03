@@ -1,7 +1,9 @@
 ---
 sidebar_position: 11
+title: "Python Shallow vs Deep Copy"
+sidebar_label: "Shallow & Deep Copy"
+description: "Shallow and deep copies in Python: object identity with id(), copy.copy versus copy.deepcopy, and nested lists."
 ---
-
 
 # Shallow & Deep Copy
 

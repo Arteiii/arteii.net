@@ -1,8 +1,9 @@
 ---
 id: tuples
-title: Tuples
 sidebar_position: 1
-description: (i32, bool)
+title: "Rust Tuples"
+sidebar_label: "Tuples"
+description: "Tuples in Rust: grouping values of different types, destructuring, and returning multiple values from a function."
 ---
 
 In Rust, a tuple is a collection of values of different types grouped together into a single compound type. It’s handy

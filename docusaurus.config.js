@@ -274,7 +274,7 @@ module.exports = {
           remarkPlugins: [math],
           rehypePlugins: [katex],
 
-          blogTitle: "Blog",
+          blogTitle: "Blog: Systems Programming and Security",
           blogDescription:
             "Articles by Ben Braun on systems programming, security, cryptography, Linux and Python.",
           postsPerPage: "ALL",

@@ -1,8 +1,9 @@
 ---
 id: booleans
-title: Booleans
 sidebar_position: 3
-description: bool
+title: "Rust Booleans (bool)"
+sidebar_label: "Booleans"
+description: "The bool type in Rust: true and false, memory size, boolean operators and using bools in conditions."
 ---
 
 A **boolean** in Rust is represented by the `bool` type and can only have two possible values: `true` or `false`. At a

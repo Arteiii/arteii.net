@@ -1,6 +1,5 @@
 ---
 slug: cryptography
-title: Cryptography
 authors: arteii
 keywords:
   [
@@ -12,6 +11,8 @@ keywords:
   ]
 date: 2023-07-25T18:00
 draft: true
+title: "Cryptography Basics: Symmetric and Asymmetric Encryption"
+description: "An introduction to cryptography: symmetric and asymmetric encryption, hashing and how they protect data in modern networked systems."
 ---
 
 In today's digital world, where data has immense value and communication is networked, the security of sensitive

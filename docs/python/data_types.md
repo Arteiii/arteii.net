@@ -1,5 +1,8 @@
 ---
 sidebar_position: 2
+title: "Python Data Types: Integers, Floats and More"
+sidebar_label: "Datatypes"
+description: "Python data types explained: integers of any size, binary, octal and hex literals, floats, complex numbers and booleans."
 ---
 
 # Datatypes

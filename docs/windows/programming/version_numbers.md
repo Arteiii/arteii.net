@@ -1,7 +1,9 @@
 ---
 id: version_numbers
-title: Version Numbers
 sidebar_position: 4
+title: "Windows Version Numbers via KUSER_SHARED_DATA"
+sidebar_label: "Version Numbers"
+description: "Reading Windows version numbers the undocumented way through KUSER_SHARED_DATA, mapped at 0x7FFE0000 in every process."
 ---
 
 Undocumented way of retrieving Windows version numbers using a structure called `KUSER_SHARED_DATA`  

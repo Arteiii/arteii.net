@@ -1,6 +1,6 @@
 ---
 title: Impressum
-description: Impressum (Anbieterkennzeichnung) gemäß § 5 DDG
+description: "Impressum (Anbieterkennzeichnung) gemäß § 5 DDG und Kontaktangaben für arteii.net von Ben Braun."
 ---
 
 <div lang="de">

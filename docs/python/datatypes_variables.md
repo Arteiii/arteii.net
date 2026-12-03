@@ -1,5 +1,8 @@
 ---
 sidebar_position: 1
+title: "Python Variables and Assignment"
+sidebar_label: "Variables"
+description: "How variables work in Python: assignment, naming rules, dynamic typing and multiple assignment."
 ---
 
 # Variables

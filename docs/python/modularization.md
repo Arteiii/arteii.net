@@ -1,5 +1,8 @@
 ---
 sidebar_position: 15
+title: "Python Modules and Packages"
+sidebar_label: "Modularization"
+description: "Modularization in Python: importing modules, writing your own modules and organizing code into packages."
 ---
 
 # Modularization

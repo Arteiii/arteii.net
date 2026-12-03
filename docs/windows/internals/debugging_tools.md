@@ -1,5 +1,6 @@
 ---
 sidebar_position: 2
+description: "Debugging Tools for Windows: WinDbg, cdb, kd and how to use them for user-mode and kernel debugging."
 ---
 
 # Debugging Tools for Windows

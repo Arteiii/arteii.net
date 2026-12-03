@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 sidebar_label: Formulas
+description: "Computer architecture formulas: CPU time, speedup, CPI, Amdahl's law and other performance equations in one place."
 ---
 
 # Computer Architecture Formulas

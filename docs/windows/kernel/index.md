@@ -1,6 +1,8 @@
 ---
 sidebar_label: Kernel Driver
 sidebar_position: 7
+title: "Windows Kernel Driver Development: Prerequisites"
+description: "Prerequisites for Windows kernel driver development: Visual Studio, the WDK, a test VM and enabling test signing."
 ---
 
 # Prerequisites

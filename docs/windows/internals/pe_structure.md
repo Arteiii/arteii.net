@@ -1,5 +1,8 @@
 ---
 sidebar_position: 4
+title: "PE File Structure: Headers and Sections"
+sidebar_label: "PE-Structure"
+description: "The Portable Executable (PE) format: DOS and NT headers, optional header, data directories and sections like .text and .data."
 ---
 
 # PE-Structure
