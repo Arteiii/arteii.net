@@ -6,7 +6,11 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
 
 jobs:
   publish:
@@ -84,9 +88,27 @@ jobs:
           yarn install --frozen-lockfile
           yarn build
 
-      - name: Deploy to GitHub Pages
-        if: success()
-        uses: peaceiris/actions-gh-pages@v4
+      - name: Deploy to Cloudflare
+        uses: cloudflare/wrangler-action@v3
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./build
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4"
+          command: deploy
+
+      # IndexNow: only pages whose text changed since the last deploy
+      - name: Restore IndexNow state
+        uses: actions/cache/restore@v6
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.sha }}
+          restore-keys: indexnow-
+
+      - name: Notify IndexNow
+        run: node scripts/indexnow.mjs
+
+      - name: Save IndexNow state
+        uses: actions/cache/save@v6
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.sha }}

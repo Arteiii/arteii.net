@@ -1,0 +1,17 @@
+// Cloudflare Workers (static assets only, no Worker code).
+// Deployed from GitHub Actions (.github/workflows/deploy-docusaurus.yml).
+{
+  "name": "arteii-net",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./build",
+    // Docusaurus writes build/404.html
+    "not_found_handling": "404-page",
+    // trailingSlash: true in docusaurus.config.js -> pages live at /foo/
+    "html_handling": "auto-trailing-slash"
+  },
+  // custom domain; needs the arteii.net zone in the same Cloudflare account
+  "routes": [{ "pattern": "arteii.net", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
