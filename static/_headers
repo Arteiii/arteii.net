@@ -32,3 +32,6 @@
   Content-Type: text/plain; charset=utf-8
 /download/*.vcf
   Content-Type: text/vcard; charset=utf-8
+
+/build-id.txt
+  Cache-Control: no-store

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: deploy
@@ -88,13 +88,26 @@ jobs:
           yarn install --frozen-lockfile
           yarn build
 
-      - name: Deploy to Cloudflare
-        uses: cloudflare/wrangler-action@v3
+      # Cloudflare Pages publishes the gh-pages branch (no build on Cloudflare)
+      - name: Mark build
+        run: echo "${{ github.sha }}" > build/build-id.txt
+
+      - name: Push to gh-pages
+        if: success()
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          wranglerVersion: "4"
-          command: deploy
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build
+
+      - name: Wait until Cloudflare Pages serves this build
+        run: |
+          for i in $(seq 1 40); do
+            if [ "$(curl -fsS "https://arteii.net/build-id.txt?t=$i" 2>/dev/null)" = "${{ github.sha }}" ]; then
+              echo "live"; exit 0
+            fi
+            sleep 15
+          done
+          echo "not live after 10 minutes"; exit 1
 
       # IndexNow: only pages whose text changed since the last deploy
       - name: Restore IndexNow state
